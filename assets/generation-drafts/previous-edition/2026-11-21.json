@@ -1,0 +1,607 @@
+{
+  "version": 1,
+  "date": "2026-11-21",
+  "seed": 1227520947,
+  "subject": "spinning top",
+  "model": "google/gemini-3.1-pro-preview",
+  "design": {
+    "name": "spinning_top",
+    "parts": [
+      {
+        "shape": "lathe",
+        "color": "#b5a642",
+        "position": [
+          0,
+          -0.8,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.05,
+          0.1,
+          0.05
+        ],
+        "profile": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "shape": "lathe",
+        "color": "#5c4033",
+        "position": [
+          0,
+          -0.4,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.3,
+          0.6
+        ],
+        "profile": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "shape": "cylinder",
+        "color": "#fffdd0",
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.05,
+          0.6
+        ],
+        "profile": []
+      },
+      {
+        "shape": "lathe",
+        "color": "#5c4033",
+        "position": [
+          0,
+          0.15,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.2,
+          0.6
+        ],
+        "profile": [
+          [
+            1,
+            -1
+          ],
+          [
+            0.9,
+            -0.2
+          ],
+          [
+            0.4,
+            0.8
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "shape": "cylinder",
+        "color": "#b87333",
+        "position": [
+          0,
+          0.37,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.15,
+          0.05,
+          0.15
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#5c4033",
+        "position": [
+          0,
+          0.6,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.08,
+          0.25,
+          0.08
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#800020",
+        "position": [
+          0,
+          0.9,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.15,
+          0.1,
+          0.15
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#fffdd0",
+        "position": [
+          0,
+          0.6,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.12,
+          0.03,
+          0.12
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#008080",
+        "position": [
+          0,
+          0.05,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.75,
+          0.05,
+          0.75
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#008080",
+        "position": [
+          0,
+          0.18,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.45,
+          0.05,
+          0.45
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#b87333",
+        "position": [
+          0,
+          -0.3,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.55,
+          0.05,
+          0.55
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#800020",
+        "position": [
+          0.6,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#800020",
+        "position": [
+          -0.6,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#800020",
+        "position": [
+          0,
+          -0.1,
+          0.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#800020",
+        "position": [
+          0,
+          -0.1,
+          -0.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.05,
+          0.05,
+          0.05
+        ],
+        "profile": []
+      }
+    ],
+    "variants": [
+      {
+        "name": "Thick Stem",
+        "changes": [
+          {
+            "part": 5,
+            "position": [
+              0,
+              0.6,
+              0
+            ],
+            "scale": [
+              0.12,
+              0.25,
+              0.12
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 6,
+            "position": [
+              0,
+              0.9,
+              0
+            ],
+            "scale": [
+              0.2,
+              0.1,
+              0.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 7,
+            "position": [
+              0,
+              0.6,
+              0
+            ],
+            "scale": [
+              0.18,
+              0.03,
+              0.18
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Long Tip",
+        "changes": [
+          {
+            "part": 0,
+            "position": [
+              0,
+              -0.9,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.2,
+              0.05
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 10,
+            "position": [
+              0,
+              -0.4,
+              0
+            ],
+            "scale": [
+              0.4,
+              0.05,
+              0.4
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Flat Knob",
+        "changes": [
+          {
+            "part": 6,
+            "position": [
+              0,
+              0.85,
+              0
+            ],
+            "scale": [
+              0.25,
+              0.05,
+              0.25
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wide Band",
+        "changes": [
+          {
+            "part": 2,
+            "position": [
+              0,
+              -0.1,
+              0
+            ],
+            "scale": [
+              0.6,
+              0.1,
+              0.6
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spaced Rings",
+        "changes": [
+          {
+            "part": 8,
+            "position": [
+              0,
+              0,
+              -0.02
+            ],
+            "scale": [
+              0.85,
+              0.05,
+              0.85
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 9,
+            "position": [
+              0,
+              0.25,
+              0
+            ],
+            "scale": [
+              0.35,
+              0.05,
+              0.35
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Short Stem",
+        "changes": [
+          {
+            "part": 5,
+            "position": [
+              0,
+              0.5,
+              0
+            ],
+            "scale": [
+              0.08,
+              0.15,
+              0.08
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 6,
+            "position": [
+              0,
+              0.7,
+              0
+            ],
+            "scale": [
+              0.15,
+              0.1,
+              0.15
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 7,
+            "position": [
+              0,
+              0.5,
+              0
+            ],
+            "scale": [
+              0.12,
+              0.03,
+              0.12
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

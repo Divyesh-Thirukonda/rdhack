@@ -2,3 +2,9 @@ node_modules
 .DS_Store
 dist
 .env
+.env.*
+!.env.example
+
+# Keep credential setup screenshots and oversized source recordings local.
+assets/openrouter-key-*.jpg
+assets/submission/*.mov

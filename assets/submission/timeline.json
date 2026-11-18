@@ -1,0 +1,277 @@
+[
+  {
+    "file": "frame-000.png",
+    "seconds": 3,
+    "caption": "A hidden object. You choose the clues."
+  },
+  {
+    "file": "frame-001.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-002.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-003.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-004.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-005.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-006.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-007.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-008.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-009.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-010.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-011.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-012.png",
+    "seconds": 0.12,
+    "caption": "Rotate the box. Plan your cut."
+  },
+  {
+    "file": "frame-013.png",
+    "seconds": 4,
+    "caption": "Print a cross-section. Each scan costs points."
+  },
+  {
+    "file": "frame-014.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-015.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-016.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-017.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-018.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-019.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-020.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-021.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-022.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-023.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-024.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-025.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-026.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-027.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-028.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-029.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-030.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-031.png",
+    "seconds": 0.1,
+    "caption": "Try another angle before leaving the lab."
+  },
+  {
+    "file": "frame-032.png",
+    "seconds": 4,
+    "caption": "Same object. A different slice."
+  },
+  {
+    "file": "frame-033.png",
+    "seconds": 0.2,
+    "caption": "Move the cutting plane deeper."
+  },
+  {
+    "file": "frame-034.png",
+    "seconds": 0.2,
+    "caption": "Move the cutting plane deeper."
+  },
+  {
+    "file": "frame-035.png",
+    "seconds": 0.2,
+    "caption": "Move the cutting plane deeper."
+  },
+  {
+    "file": "frame-036.png",
+    "seconds": 0.2,
+    "caption": "Move the cutting plane deeper."
+  },
+  {
+    "file": "frame-037.png",
+    "seconds": 0.2,
+    "caption": "Move the cutting plane deeper."
+  },
+  {
+    "file": "frame-038.png",
+    "seconds": 3,
+    "caption": "Collect enough evidence. Keep as many points as you can."
+  },
+  {
+    "file": "frame-039.png",
+    "seconds": 4,
+    "caption": "Leave the lab when you have enough scans."
+  },
+  {
+    "file": "frame-040.png",
+    "seconds": 4,
+    "caption": "Six different objects. Which one fits your scans?"
+  },
+  {
+    "file": "frame-041.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-042.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-043.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-044.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-045.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-046.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-047.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-048.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-049.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-050.png",
+    "seconds": 0.12,
+    "caption": "Rotate any choice to inspect its shape."
+  },
+  {
+    "file": "frame-051.png",
+    "seconds": 3,
+    "caption": "Your saved maps stay with you."
+  },
+  {
+    "file": "frame-052.png",
+    "seconds": 2,
+    "caption": "Compare the cuts you chose."
+  },
+  {
+    "file": "frame-053.png",
+    "seconds": 2,
+    "caption": "Make your hypothesis."
+  },
+  {
+    "file": "frame-054.png",
+    "seconds": 5,
+    "caption": "Three scans. One correct guess. 700 points."
+  }
+]

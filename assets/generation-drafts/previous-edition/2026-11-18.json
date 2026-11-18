@@ -1,0 +1,1033 @@
+{
+  "version": 1,
+  "date": "2026-11-18",
+  "seed": 1996293113,
+  "subject": "wind-up carousel toy",
+  "model": "openai/gpt-5.4-mini",
+  "design": {
+    "name": "wind-up carousel toy",
+    "parts": [
+      {
+        "shape": "cylinder",
+        "color": "#8B5A2B",
+        "position": [
+          0,
+          -0.62,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.68,
+          0.1,
+          0.68
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#B08D57",
+        "position": [
+          0,
+          -0.49,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.72,
+          0.05,
+          0.72
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#C9B27E",
+        "position": [
+          0,
+          -0.4,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.05,
+          0.6
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0,
+          -0.05,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.06,
+          0.52,
+          0.06
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#C9B27E",
+        "position": [
+          0,
+          0.28,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.18,
+          0.04,
+          0.18
+        ],
+        "profile": []
+      },
+      {
+        "shape": "lathe",
+        "color": "#7A2E3A",
+        "position": [
+          0,
+          0.58,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.82,
+          0.24,
+          0.82
+        ],
+        "profile": [
+          [
+            0,
+            -1
+          ],
+          [
+            0.18,
+            -0.96
+          ],
+          [
+            0.38,
+            -0.78
+          ],
+          [
+            0.52,
+            -0.5
+          ],
+          [
+            0.6,
+            -0.18
+          ],
+          [
+            0.64,
+            0.08
+          ],
+          [
+            0.58,
+            0.34
+          ],
+          [
+            0.42,
+            0.58
+          ],
+          [
+            0.18,
+            0.8
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0.82
+          ],
+          [
+            0.12,
+            0.62
+          ],
+          [
+            0.18,
+            0.3
+          ],
+          [
+            0.16,
+            -0.02
+          ],
+          [
+            0.1,
+            -0.34
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0,
+          0.88,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.05,
+          0.08,
+          0.05
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#C9B27E",
+        "position": [
+          0,
+          0.65,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.66,
+          0.04,
+          0.66
+        ],
+        "profile": []
+      },
+      {
+        "shape": "box",
+        "color": "#B08D57",
+        "position": [
+          0.34,
+          0.52,
+          0
+        ],
+        "rotation": [
+          0,
+          18,
+          12
+        ],
+        "scale": [
+          0.08,
+          0.12,
+          0.06
+        ],
+        "profile": []
+      },
+      {
+        "shape": "box",
+        "color": "#B08D57",
+        "position": [
+          -0.34,
+          0.52,
+          0
+        ],
+        "rotation": [
+          0,
+          -18,
+          -12
+        ],
+        "scale": [
+          0.08,
+          0.12,
+          0.06
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#7A2E3A",
+        "position": [
+          0,
+          0.1,
+          0.36
+        ],
+        "rotation": [
+          0,
+          0,
+          8
+        ],
+        "scale": [
+          0.12,
+          0.1,
+          0.18
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0.06,
+          0.08,
+          0.3
+        ],
+        "rotation": [
+          0,
+          0,
+          28
+        ],
+        "scale": [
+          0.03,
+          0.16,
+          0.03
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#C9B27E",
+        "position": [
+          0.1,
+          0.22,
+          0.26
+        ],
+        "rotation": [
+          0,
+          12,
+          8
+        ],
+        "scale": [
+          0.08,
+          0.06,
+          0.1
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0,
+          -0.08,
+          0.39
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.24,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0.1,
+          -0.2,
+          0.34
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.2,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          -0.1,
+          -0.2,
+          0.34
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.2,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#7A2E3A",
+        "position": [
+          -0.34,
+          0.1,
+          0
+        ],
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "scale": [
+          0.12,
+          0.1,
+          0.18
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          -0.28,
+          0.08,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          -28
+        ],
+        "scale": [
+          0.03,
+          0.16,
+          0.03
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#C9B27E",
+        "position": [
+          -0.22,
+          0.22,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          -8
+        ],
+        "scale": [
+          0.08,
+          0.06,
+          0.1
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          -0.34,
+          -0.08,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.24,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          -0.22,
+          -0.2,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.2,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          -0.46,
+          -0.2,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.2,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#7A2E3A",
+        "position": [
+          0.34,
+          0.1,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          -8
+        ],
+        "scale": [
+          0.12,
+          0.1,
+          0.18
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0.28,
+          0.08,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          28
+        ],
+        "scale": [
+          0.03,
+          0.16,
+          0.03
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#C9B27E",
+        "position": [
+          0.22,
+          0.22,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          -12,
+          -8
+        ],
+        "scale": [
+          0.08,
+          0.06,
+          0.1
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0.34,
+          -0.08,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.24,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0.22,
+          -0.2,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.2,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          0.46,
+          -0.2,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.2,
+          0.02
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#B87333",
+        "position": [
+          -0.64,
+          -0.56,
+          0.38
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          0.1,
+          0.03,
+          0.1
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#B08D57",
+        "position": [
+          -0.64,
+          -0.62,
+          0.38
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.02,
+          0.12,
+          0.02
+        ],
+        "profile": []
+      }
+    ],
+    "variants": [
+      {
+        "name": "taller canopy",
+        "changes": [
+          {
+            "part": 5,
+            "position": [
+              0,
+              0.65,
+              0
+            ],
+            "scale": [
+              0.86,
+              0.28,
+              0.86
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 3,
+            "position": [
+              0,
+              -0.02,
+              0
+            ],
+            "scale": [
+              0.06,
+              0.56,
+              0.06
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 7,
+            "position": [
+              0,
+              0.69,
+              0
+            ],
+            "scale": [
+              0.68,
+              0.05,
+              0.68
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "wider base",
+        "changes": [
+          {
+            "part": 0,
+            "position": [
+              0,
+              -0.62,
+              0
+            ],
+            "scale": [
+              0.74,
+              0.1,
+              0.74
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 1,
+            "position": [
+              0,
+              -0.49,
+              0
+            ],
+            "scale": [
+              0.78,
+              0.05,
+              0.78
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 2,
+            "position": [
+              0,
+              -0.4,
+              0
+            ],
+            "scale": [
+              0.66,
+              0.05,
+              0.66
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "lower roof",
+        "changes": [
+          {
+            "part": 5,
+            "position": [
+              0,
+              0.52,
+              0
+            ],
+            "scale": [
+              0.8,
+              0.22,
+              0.8
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 6,
+            "position": [
+              0,
+              0.77,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.06,
+              0.05
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 4,
+            "position": [
+              0,
+              0.23,
+              0
+            ],
+            "scale": [
+              0.2,
+              0.03,
+              0.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "slender pole",
+        "changes": [
+          {
+            "part": 3,
+            "position": [
+              0,
+              -0.03,
+              0
+            ],
+            "scale": [
+              0.045,
+              0.58,
+              0.045
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 4,
+            "position": [
+              0,
+              0.31,
+              0
+            ],
+            "scale": [
+              0.16,
+              0.04,
+              0.16
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 7,
+            "position": [
+              0,
+              0.71,
+              0
+            ],
+            "scale": [
+              0.6,
+              0.04,
+              0.6
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "offset horses",
+        "changes": [
+          {
+            "part": 11,
+            "position": [
+              0.04,
+              0.08,
+              0.39
+            ],
+            "scale": [
+              0.03,
+              0.15,
+              0.03
+            ],
+            "rotation": [
+              0,
+              0,
+              14
+            ]
+          },
+          {
+            "part": 19,
+            "position": [
+              0.3,
+              0.12,
+              -0.1
+            ],
+            "scale": [
+              0.13,
+              0.1,
+              0.17
+            ],
+            "rotation": [
+              0,
+              0,
+              -2
+            ]
+          },
+          {
+            "part": 26,
+            "position": [
+              -0.58,
+              -0.56,
+              0.34
+            ],
+            "scale": [
+              0.09,
+              0.03,
+              0.09
+            ],
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "chunkier trim",
+        "changes": [
+          {
+            "part": 1,
+            "position": [
+              0,
+              -0.49,
+              0
+            ],
+            "scale": [
+              0.82,
+              0.06,
+              0.82
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 8,
+            "position": [
+              0.38,
+              0.5,
+              0
+            ],
+            "scale": [
+              0.09,
+              0.14,
+              0.07
+            ],
+            "rotation": [
+              0,
+              18,
+              12
+            ]
+          },
+          {
+            "part": 9,
+            "position": [
+              -0.38,
+              0.5,
+              0
+            ],
+            "scale": [
+              0.09,
+              0.14,
+              0.07
+            ],
+            "rotation": [
+              0,
+              -18,
+              -12
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "version": 1,
+  "date": "2026-11-22",
+  "seed": 188912365,
+  "subject": "ceramic teapot",
+  "model": "google/gemini-3.1-pro-preview",
+  "design": {
+    "name": "ceramic teapot",
+    "parts": [
+      {
+        "shape": "lathe",
+        "color": "#F5F5DC",
+        "position": [
+          0,
+          -0.2,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.6,
+          0.4,
+          0.6
+        ],
+        "profile": [
+          [
+            0,
+            -1
+          ],
+          [
+            0.6,
+            -1
+          ],
+          [
+            0.9,
+            -0.5
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0.9,
+            0.5
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0.4,
+            1
+          ],
+          [
+            0.45,
+            0.8
+          ],
+          [
+            0.8,
+            0.4
+          ],
+          [
+            0.85,
+            0
+          ],
+          [
+            0.75,
+            -0.4
+          ],
+          [
+            0.5,
+            -0.9
+          ],
+          [
+            0,
+            -0.9
+          ]
+        ]
+      },
+      {
+        "shape": "torus",
+        "color": "#008080",
+        "position": [
+          0,
+          -0.58,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.35,
+          0.35,
+          0.2
+        ],
+        "profile": []
+      },
+      {
+        "shape": "lathe",
+        "color": "#F5F5DC",
+        "position": [
+          0,
+          0.22,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.3,
+          0.1,
+          0.3
+        ],
+        "profile": [
+          [
+            0,
+            -1
+          ],
+          [
+            0.8,
+            -1
+          ],
+          [
+            1,
+            -0.5
+          ],
+          [
+            0.8,
+            0.5
+          ],
+          [
+            0.2,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "shape": "torus",
+        "color": "#800020",
+        "position": [
+          0,
+          0.2,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.35,
+          0.35,
+          0.1
+        ],
+        "profile": []
+      },
+      {
+        "shape": "ellipsoid",
+        "color": "#8B4513",
+        "position": [
+          0,
+          0.35,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.08,
+          0.08,
+          0.08
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#F5F5DC",
+        "position": [
+          0,
+          -0.1,
+          0.55
+        ],
+        "rotation": [
+          45,
+          0,
+          0
+        ],
+        "scale": [
+          0.12,
+          0.25,
+          0.12
+        ],
+        "profile": []
+      },
+      {
+        "shape": "cylinder",
+        "color": "#F5F5DC",
+        "position": [
+          0,
+          0.1,
+          0.75
+        ],
+        "rotation": [
+          30,
+          0,
+          0
+        ],
+        "scale": [
+          0.08,
+          0.2,
+          0.08
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#F5F5DC",
+        "position": [
+          0,
+          -0.1,
+          -0.6
+        ],
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "scale": [
+          0.3,
+          0.4,
+          0.1
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#008080",
+        "position": [
+          0,
+          -0.1,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.61,
+          0.61,
+          0.05
+        ],
+        "profile": []
+      },
+      {
+        "shape": "torus",
+        "color": "#800020",
+        "position": [
+          0,
+          0.05,
+          0
+        ],
+        "rotation": [
+          90,
+          0,
+          0
+        ],
+        "scale": [
+          0.55,
+          0.55,
+          0.03
+        ],
+        "profile": []
+      }
+    ],
+    "variants": [
+      {
+        "name": "Taller Body",
+        "changes": [
+          {
+            "part": 0,
+            "position": [
+              0,
+              -0.1,
+              0
+            ],
+            "scale": [
+              0.55,
+              0.55,
+              0.55
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 2,
+            "position": [
+              0,
+              0.47,
+              0
+            ],
+            "scale": [
+              0.28,
+              0.1,
+              0.28
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 3,
+            "position": [
+              0,
+              0.45,
+              0
+            ],
+            "scale": [
+              0.32,
+              0.32,
+              0.1
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 4,
+            "position": [
+              0,
+              0.6,
+              0
+            ],
+            "scale": [
+              0.08,
+              0.08,
+              0.08
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wider Body",
+        "changes": [
+          {
+            "part": 0,
+            "position": [
+              0,
+              -0.25,
+              0
+            ],
+            "scale": [
+              0.7,
+              0.35,
+              0.7
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 8,
+            "position": [
+              0,
+              -0.15,
+              0
+            ],
+            "scale": [
+              0.71,
+              0.71,
+              0.05
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 9,
+            "position": [
+              0,
+              -0.05,
+              0
+            ],
+            "scale": [
+              0.65,
+              0.65,
+              0.03
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Large Spout",
+        "changes": [
+          {
+            "part": 5,
+            "position": [
+              0,
+              -0.05,
+              0.6
+            ],
+            "scale": [
+              0.15,
+              0.3,
+              0.15
+            ],
+            "rotation": [
+              40,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 6,
+            "position": [
+              0,
+              0.18,
+              0.85
+            ],
+            "scale": [
+              0.11,
+              0.25,
+              0.11
+            ],
+            "rotation": [
+              25,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Round Handle",
+        "changes": [
+          {
+            "part": 7,
+            "position": [
+              0,
+              -0.1,
+              -0.65
+            ],
+            "scale": [
+              0.35,
+              0.35,
+              0.12
+            ],
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Large Lid",
+        "changes": [
+          {
+            "part": 2,
+            "position": [
+              0,
+              0.24,
+              0
+            ],
+            "scale": [
+              0.4,
+              0.12,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 3,
+            "position": [
+              0,
+              0.22,
+              0
+            ],
+            "scale": [
+              0.45,
+              0.45,
+              0.1
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "part": 4,
+            "position": [
+              0,
+              0.4,
+              0
+            ],
+            "scale": [
+              0.12,
+              0.12,
+              0.12
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Elevated Base",
+        "changes": [
+          {
+            "part": 1,
+            "position": [
+              0,
+              -0.65,
+              0
+            ],
+            "scale": [
+              0.35,
+              0.35,
+              0.3
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

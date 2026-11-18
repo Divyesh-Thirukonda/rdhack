@@ -1,0 +1,2525 @@
+{
+  "version": 1,
+  "date": "2026-11-15",
+  "seed": 316148608,
+  "subject": "mechanical typewriter",
+  "model": "google/gemini-3.1-pro-preview",
+  "design": {
+    "name": "Desktop Mechanisms",
+    "parts": [],
+    "variants": [],
+    "choices": [
+      {
+        "name": "typewriter",
+        "parts": [
+          {
+            "shape": "box",
+            "color": "#008080",
+            "position": [
+              0,
+              -0.4,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.7,
+              0.15,
+              0.6
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#008080",
+            "position": [
+              0,
+              -0.2,
+              -0.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.65,
+              0.1,
+              0.3
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#fffdd0",
+            "position": [
+              0,
+              -0.2,
+              0.3
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.6,
+              0.05,
+              0.25
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.5,
+              -0.18,
+              0.3
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.3,
+              -0.18,
+              0.3
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.1,
+              -0.18,
+              0.3
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.1,
+              -0.18,
+              0.3
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.3,
+              -0.18,
+              0.3
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              -0.18,
+              0.3
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.4,
+              -0.18,
+              0.4
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.2,
+              -0.18,
+              0.4
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0,
+              -0.18,
+              0.4
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.2,
+              -0.18,
+              0.4
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.4,
+              -0.18,
+              0.4
+            ],
+            "rotation": [
+              15,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.06,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0,
+              0.05,
+              -0.2
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.1,
+              0.75,
+              0.1
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.8,
+              0.05,
+              -0.2
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.8,
+              0.05,
+              -0.2
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              -0.5,
+              -0.55,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              -0.55,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              -0.5,
+              -0.55,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              -0.55,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#008080",
+            "position": [
+              0,
+              -0.05,
+              0.1
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ],
+            "scale": [
+              0.4,
+              0.1,
+              0.4
+            ],
+            "profile": []
+          }
+        ]
+      },
+      {
+        "name": "cash register",
+        "parts": [
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0,
+              -0.4,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.7,
+              0.15,
+              0.6
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              0,
+              -0.25,
+              0.55
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.65,
+              0.1,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0,
+              -0.05,
+              -0.1
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.65,
+              0.25,
+              0.4
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0,
+              0.35,
+              -0.2
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.5,
+              0.15,
+              0.2
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0,
+              0.35,
+              -0.2
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.12,
+              0.45,
+              0.12
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0,
+              -0.05,
+              0.35
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.6,
+              0.2,
+              0.15
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.4,
+              0.05,
+              0.35
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.2,
+              0.05,
+              0.35
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0,
+              0.05,
+              0.35
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.2,
+              0.05,
+              0.35
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.4,
+              0.05,
+              0.35
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.3,
+              -0.05,
+              0.4
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.1,
+              -0.05,
+              0.4
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.1,
+              -0.05,
+              0.4
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.3,
+              -0.05,
+              0.4
+            ],
+            "rotation": [
+              20,
+              0,
+              0
+            ],
+            "scale": [
+              0.04,
+              0.06,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#8b5a2b",
+            "position": [
+              0.7,
+              0,
+              -0.1
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.1,
+              0.05,
+              0.1
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              -0.5,
+              -0.55,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0.5,
+              -0.55,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              -0.5,
+              -0.55,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0.5,
+              -0.55,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          }
+        ]
+      },
+      {
+        "name": "sewing machine",
+        "parts": [
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              0,
+              -0.4,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.7,
+              0.15,
+              0.5
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0,
+              -0.24,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.65,
+              0.02,
+              0.45
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#800020",
+            "position": [
+              0.45,
+              0.1,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.15,
+              0.35,
+              0.2
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#800020",
+            "position": [
+              -0.05,
+              0.35,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.4,
+              0.1,
+              0.15
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#800020",
+            "position": [
+              -0.4,
+              0.15,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.1,
+              0.15,
+              0.15
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.4,
+              -0.05,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.15,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "torus",
+            "color": "#b5a642",
+            "position": [
+              0.65,
+              0.15,
+              0
+            ],
+            "rotation": [
+              90,
+              0,
+              90
+            ],
+            "scale": [
+              0.2,
+              0.2,
+              0.2
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.65,
+              0.15,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.2,
+              0.45,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.1,
+              0.45,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.3,
+              0.45,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              -0.5,
+              -0.55,
+              -0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              0.5,
+              -0.55,
+              -0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              -0.5,
+              -0.55,
+              0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              0.5,
+              -0.55,
+              0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0,
+              -0.15,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.4,
+              0.05,
+              0.3
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.4,
+              -0.22,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.01,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.4,
+              -0.18,
+              0
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ],
+            "scale": [
+              0.01,
+              0.05,
+              0.01
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.45,
+              -0.18,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.01,
+              0.05,
+              0.01
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.35,
+              -0.18,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.01,
+              0.05,
+              0.01
+            ],
+            "profile": []
+          }
+        ]
+      },
+      {
+        "name": "music box",
+        "parts": [
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              0,
+              -0.3,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.7,
+              0.25,
+              0.5
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              0,
+              0.1,
+              -0.4
+            ],
+            "rotation": [
+              45,
+              0,
+              0
+            ],
+            "scale": [
+              0.7,
+              0.45,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0,
+              -0.15,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.15,
+              0.5,
+              0.15
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0,
+              -0.15,
+              -0.25
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.5,
+              0.05,
+              0.1
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b87333",
+            "position": [
+              -0.55,
+              -0.15,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b87333",
+            "position": [
+              0.55,
+              -0.15,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              -0.5,
+              -0.55,
+              -0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0.5,
+              -0.55,
+              -0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              -0.5,
+              -0.55,
+              0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0.5,
+              -0.55,
+              0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#fffdd0",
+            "position": [
+              -0.3,
+              -0.15,
+              -0.15
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.02,
+              0.08
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#fffdd0",
+            "position": [
+              -0.1,
+              -0.15,
+              -0.15
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.02,
+              0.08
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#fffdd0",
+            "position": [
+              0.1,
+              -0.15,
+              -0.15
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.02,
+              0.08
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#fffdd0",
+            "position": [
+              0.3,
+              -0.15,
+              -0.15
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.02,
+              0.08
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.8,
+              -0.15,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.02,
+              0.1,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.9,
+              -0.15,
+              0.05
+            ],
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.9,
+              -0.15,
+              0.1
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.04,
+              0.02,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0,
+              -0.05,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.65,
+              0.02,
+              0.45
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0,
+              0.4,
+              -0.55
+            ],
+            "rotation": [
+              45,
+              0,
+              0
+            ],
+            "scale": [
+              0.2,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0,
+              -0.15,
+              0.45
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.1,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          }
+        ]
+      },
+      {
+        "name": "phonograph",
+        "parts": [
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              0,
+              -0.4,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.7,
+              0.15,
+              0.6
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#008080",
+            "position": [
+              -0.15,
+              -0.2,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.45,
+              0.05,
+              0.45
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.15,
+              -0.14,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.02,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              -0.1,
+              0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.15,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.35,
+              0.02,
+              0.15
+            ],
+            "rotation": [
+              0,
+              45,
+              90
+            ],
+            "scale": [
+              0.02,
+              0.25,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0.15,
+              -0.02,
+              -0.05
+            ],
+            "rotation": [
+              0,
+              -45,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.03,
+              0.08
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              0.2,
+              -0.2
+            ],
+            "rotation": [
+              45,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.2,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "lathe",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              0.5,
+              -0.4
+            ],
+            "rotation": [
+              -45,
+              0,
+              0
+            ],
+            "scale": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "profile": [
+              [
+                0,
+                -1
+              ],
+              [
+                0.1,
+                -0.5
+              ],
+              [
+                0.3,
+                0
+              ],
+              [
+                0.6,
+                0.5
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0.95,
+                1
+              ],
+              [
+                0.55,
+                0.5
+              ],
+              [
+                0.25,
+                0
+              ],
+              [
+                0.05,
+                -0.5
+              ],
+              [
+                0,
+                -1
+              ]
+            ]
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              -0.5,
+              -0.55,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              -0.55,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              -0.5,
+              -0.55,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              -0.55,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.8,
+              -0.25,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.02,
+              0.1,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.9,
+              -0.25,
+              0.05
+            ],
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.9,
+              -0.25,
+              0.1
+            ],
+            "rotation": [
+              0,
+              0,
+              90
+            ],
+            "scale": [
+              0.04,
+              0.02,
+              0.04
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b87333",
+            "position": [
+              -0.15,
+              -0.18,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.07,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0.6,
+              -0.25,
+              0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0.5,
+              -0.25,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.6,
+              -0.25,
+              0.5
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.6,
+              -0.25,
+              -0.5
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.03,
+              0.03
+            ],
+            "profile": []
+          }
+        ]
+      },
+      {
+        "name": "telegraph",
+        "parts": [
+          {
+            "shape": "box",
+            "color": "#8b5a2b",
+            "position": [
+              0,
+              -0.4,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.7,
+              0.15,
+              0.5
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0,
+              -0.23,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.65,
+              0.02,
+              0.45
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b87333",
+            "position": [
+              0.4,
+              -0.1,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.15,
+              0.15,
+              0.15
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              0.4,
+              0.05,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.17,
+              0.02,
+              0.17
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.4,
+              -0.15,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.1,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              -0.1,
+              -0.05,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.35,
+              0.02,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#fffdd0",
+            "position": [
+              -0.5,
+              -0.05,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.08,
+              0.02,
+              0.08
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.1,
+              -0.15,
+              0.1
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.1,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.1,
+              -0.15,
+              -0.1
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.03,
+              0.1,
+              0.03
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              0.4,
+              0.1,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.65,
+              -0.2,
+              0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.65,
+              -0.2,
+              -0.4
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              -0.5,
+              -0.55,
+              -0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0.5,
+              -0.55,
+              -0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              -0.5,
+              -0.55,
+              0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b87333",
+            "position": [
+              0.5,
+              -0.55,
+              0.3
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "profile": []
+          },
+          {
+            "shape": "box",
+            "color": "#b5a642",
+            "position": [
+              0.2,
+              -0.05,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.05,
+              0.02,
+              0.15
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b87333",
+            "position": [
+              -0.2,
+              -0.18,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b87333",
+            "position": [
+              0,
+              -0.18,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          },
+          {
+            "shape": "cylinder",
+            "color": "#b5a642",
+            "position": [
+              -0.4,
+              -0.05,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              0.02,
+              0.05,
+              0.02
+            ],
+            "profile": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,6 +1,9 @@
 {
   "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
-  "name": "<% name %>",
+  "name": "specimen-lab",
+  "marketingAssets": {
+    "icon": "assets/submission/app-icon.png"
+  },
   "post": {
     "dir": "dist/client",
     "entrypoints": {
@@ -20,23 +23,47 @@
   "menu": {
     "items": [
       {
-        "label": "Create a new post",
-        "description": "<% name %>",
+        "label": "Create whats-in-da-box? demo",
+        "description": "Create or open the current demo post",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/demo-create"
+      },
+      {
+        "label": "Create today's whats-in-da-box?",
+        "description": "Create or open today\u2019s specimen puzzle",
         "location": "subreddit",
         "forUserType": "moderator",
         "endpoint": "/internal/menu/post-create"
       },
       {
-        "label": "Example form",
-        "description": "Show a simple form",
+        "label": "Prepare next daily object",
+        "description": "Generate and save the next daily object",
         "location": "subreddit",
         "forUserType": "moderator",
-        "endpoint": "/internal/menu/example-form"
+        "endpoint": "/internal/menu/object-prepare"
       }
     ]
   },
-  "forms": {
-    "exampleForm": "/internal/form/example-submit"
+  "permissions": {
+    "redis": true,
+    "reddit": true,
+    "http": {
+      "enable": true,
+      "domains": ["openrouter.ai"]
+    }
+  },
+  "scheduler": {
+    "tasks": {
+      "daily-specimen": {
+        "endpoint": "/internal/scheduler/daily",
+        "cron": "0 0 * * *"
+      },
+      "prepare-object": {
+        "endpoint": "/internal/scheduler/objects",
+        "cron": "15 * * * *"
+      }
+    }
   },
   "triggers": {
     "onAppInstall": "/internal/triggers/on-app-install"
@@ -44,5 +71,32 @@
   "scripts": {
     "dev": "vite build --watch",
     "build": "vite build"
+  },
+  "dev": {
+    "subreddit": "specimen_lab_dev"
+  },
+  "settings": {
+    "global": {
+      "openrouter-api-key": {
+        "type": "string",
+        "label": "OpenRouter API key",
+        "isSecret": true
+      },
+      "daily-seed-secret": {
+        "type": "string",
+        "label": "Private daily answer seed",
+        "isSecret": true
+      },
+      "daily-objects-enabled": {
+        "type": "string",
+        "label": "Daily AI objects: on or off",
+        "defaultValue": "off"
+      },
+      "object-ai-model": {
+        "type": "string",
+        "label": "Object design model",
+        "defaultValue": "google/gemini-3.1-pro-preview"
+      }
+    }
   }
 }

@@ -1,30 +1,20 @@
 import { Hono } from 'hono';
-import type { OnAppInstallRequest, TriggerResponse } from '@devvit/web/shared';
-import { context } from '@devvit/web/server';
-import { createPost } from '../core/post';
+import type { TriggerResponse } from '@devvit/web/shared';
+import { ensureDailyPost } from '../core/post.ts';
 
 export const triggers = new Hono();
-
 triggers.post('/on-app-install', async (c) => {
   try {
-    const post = await createPost();
-    const input = await c.req.json<OnAppInstallRequest>();
-
-    return c.json<TriggerResponse>(
-      {
-        status: 'success',
-        message: `Post created in subreddit ${context.subredditName} with id ${post.id} (trigger: ${input.type})`,
-      },
-      200
-    );
+    await ensureDailyPost();
+    return c.json<TriggerResponse>({ status: 'success' });
   } catch (error) {
-    console.error(`Error creating post: ${error}`);
+    console.error('Install specimen creation failed', error);
     return c.json<TriggerResponse>(
       {
         status: 'error',
-        message: 'Failed to create post',
+        message: 'Use the moderator menu to create today’s specimen.',
       },
-      400
+      500
     );
   }
 });
